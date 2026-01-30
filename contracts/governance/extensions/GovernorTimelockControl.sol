@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockControl.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockControl.trz)
 
 pragma solidity ^0.8.20;
 
-import {IGovernor, Governor} from "../Governor.sol";
-import {TimelockController} from "../TimelockController.sol";
-import {IERC165} from "../../interfaces/IERC165.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
+import {IGovernor, Governor} from "../Governor.trz";
+import {TimelockController} from "../TimelockController.trz";
+import {IERC165} from "../../interfaces/IERC165.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
 
 /**
  * @dev Extension of {Governor} that binds the execution process to an instance of {TimelockController}. This adds a

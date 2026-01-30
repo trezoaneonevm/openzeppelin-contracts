@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Burnable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Burnable.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../ERC721.sol";
-import {Context} from "../../../utils/Context.sol";
+import {ERC721} from "../ERC721.trz";
+import {Context} from "../../../utils/Context.trz";
 
 /**
  * @title ERC721 Burnable Token

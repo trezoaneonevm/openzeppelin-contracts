@@ -1,19 +1,19 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/Governor.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/Governor.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC721Receiver} from "../token/ERC721/IERC721Receiver.sol";
-import {IERC1155Receiver} from "../token/ERC1155/IERC1155Receiver.sol";
-import {EIP712} from "../utils/cryptography/EIP712.sol";
-import {SignatureChecker} from "../utils/cryptography/SignatureChecker.sol";
-import {IERC165, ERC165} from "../utils/introspection/ERC165.sol";
-import {SafeCast} from "../utils/math/SafeCast.sol";
-import {DoubleEndedQueue} from "../utils/structs/DoubleEndedQueue.sol";
-import {Address} from "../utils/Address.sol";
-import {Context} from "../utils/Context.sol";
-import {Nonces} from "../utils/Nonces.sol";
-import {IGovernor, IERC6372} from "./IGovernor.sol";
+import {IERC721Receiver} from "../token/ERC721/IERC721Receiver.trz";
+import {IERC1155Receiver} from "../token/ERC1155/IERC1155Receiver.trz";
+import {EIP712} from "../utils/cryptography/EIP712.trz";
+import {SignatureChecker} from "../utils/cryptography/SignatureChecker.trz";
+import {IERC165, ERC165} from "../utils/introspection/ERC165.trz";
+import {SafeCast} from "../utils/math/SafeCast.trz";
+import {DoubleEndedQueue} from "../utils/structs/DoubleEndedQueue.trz";
+import {Address} from "../utils/Address.trz";
+import {Context} from "../utils/Context.trz";
+import {Nonces} from "../utils/Nonces.trz";
+import {IGovernor, IERC6372} from "./IGovernor.trz";
 
 /**
  * @dev Core of the governance system, designed to be extended through various modules.

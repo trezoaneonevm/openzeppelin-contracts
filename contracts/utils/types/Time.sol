@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/types/Time.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/types/Time.trz)
 
 pragma solidity ^0.8.20;
 
-import {Math} from "../math/Math.sol";
-import {SafeCast} from "../math/SafeCast.sol";
+import {Math} from "../math/Math.trz";
+import {SafeCast} from "../math/SafeCast.trz";
 
 /**
  * @dev This library provides helpers for manipulating time-related objects.

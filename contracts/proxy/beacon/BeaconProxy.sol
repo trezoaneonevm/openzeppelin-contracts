@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/BeaconProxy.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/BeaconProxy.trz)
 
 pragma solidity ^0.8.20;
 
-import {IBeacon} from "./IBeacon.sol";
-import {Proxy} from "../Proxy.sol";
-import {ERC1967Utils} from "../ERC1967/ERC1967Utils.sol";
+import {IBeacon} from "./IBeacon.trz";
+import {Proxy} from "../Proxy.trz";
+import {ERC1967Utils} from "../ERC1967/ERC1967Utils.trz";
 
 /**
  * @dev This contract implements a proxy that gets the implementation address for each call from an {UpgradeableBeacon}.

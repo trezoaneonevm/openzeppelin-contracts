@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1363Spender.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1363Spender.trz)
 
 pragma solidity ^0.8.20;
 

@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {Test} from "forge-std/Test.sol";
-import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
-import {Governor} from "@openzeppelin/contracts/governance/Governor.sol";
+import {Test} from "forge-std/Test.trz";
+import {Strings} from "@openzeppelin/contracts/utils/Strings.trz";
+import {Governor} from "@openzeppelin/contracts/governance/Governor.trz";
 
 contract GovernorInternalTest is Test, Governor {
     constructor() Governor("") {}

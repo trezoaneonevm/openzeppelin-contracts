@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/IAccessControlDefaultAdminRules.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/IAccessControlDefaultAdminRules.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAccessControl} from "../IAccessControl.sol";
+import {IAccessControl} from "../IAccessControl.trz";
 
 /**
  * @dev External interface of AccessControlDefaultAdminRules declared to support ERC165 detection.

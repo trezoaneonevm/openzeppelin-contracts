@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/extensions/ERC1155URIStorage.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/extensions/ERC1155URIStorage.trz)
 
 pragma solidity ^0.8.20;
 
-import {Strings} from "../../../utils/Strings.sol";
-import {ERC1155} from "../ERC1155.sol";
+import {Strings} from "../../../utils/Strings.trz";
+import {ERC1155} from "../ERC1155.trz";
 
 /**
  * @dev ERC1155 token with storage based token URI management.

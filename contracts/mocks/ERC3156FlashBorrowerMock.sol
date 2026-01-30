@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {IERC20} from "../token/ERC20/IERC20.sol";
-import {IERC3156FlashBorrower} from "../interfaces/IERC3156.sol";
-import {Address} from "../utils/Address.sol";
+import {IERC20} from "../token/ERC20/IERC20.trz";
+import {IERC3156FlashBorrower} from "../interfaces/IERC3156.trz";
+import {Address} from "../utils/Address.trz";
 
 /**
  * @dev WARNING: this IERC3156FlashBorrower mock implementation is for testing purposes ONLY.

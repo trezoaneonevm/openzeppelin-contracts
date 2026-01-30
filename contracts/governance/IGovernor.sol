@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/IGovernor.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/IGovernor.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC165} from "../interfaces/IERC165.sol";
-import {IERC6372} from "../interfaces/IERC6372.sol";
+import {IERC165} from "../interfaces/IERC165.trz";
+import {IERC6372} from "../interfaces/IERC6372.trz";
 
 /**
  * @dev Interface of the {Governor} core.

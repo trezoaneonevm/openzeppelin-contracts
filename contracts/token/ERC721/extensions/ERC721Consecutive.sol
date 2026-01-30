@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Consecutive.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Consecutive.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../ERC721.sol";
-import {IERC2309} from "../../../interfaces/IERC2309.sol";
-import {BitMaps} from "../../../utils/structs/BitMaps.sol";
-import {Checkpoints} from "../../../utils/structs/Checkpoints.sol";
+import {ERC721} from "../ERC721.trz";
+import {IERC2309} from "../../../interfaces/IERC2309.trz";
+import {BitMaps} from "../../../utils/structs/BitMaps.trz";
+import {Checkpoints} from "../../../utils/structs/Checkpoints.trz";
 
 /**
  * @dev Implementation of the ERC2309 "Consecutive Transfer Extension" as defined in

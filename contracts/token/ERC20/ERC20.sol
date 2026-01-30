@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/ERC20.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/ERC20.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC20} from "./IERC20.sol";
-import {IERC20Metadata} from "./extensions/IERC20Metadata.sol";
-import {Context} from "../../utils/Context.sol";
-import {IERC20Errors} from "../../interfaces/draft-IERC6093.sol";
+import {IERC20} from "./IERC20.trz";
+import {IERC20Metadata} from "./extensions/IERC20Metadata.trz";
+import {Context} from "../../utils/Context.trz";
+import {IERC20Errors} from "../../interfaces/draft-IERC6093.trz";
 
 /**
  * @dev Implementation of the {IERC20} interface.

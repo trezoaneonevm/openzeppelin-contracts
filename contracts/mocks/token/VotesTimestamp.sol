@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC20Votes} from "../../token/ERC20/extensions/ERC20Votes.sol";
-import {ERC721Votes} from "../../token/ERC721/extensions/ERC721Votes.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
+import {ERC20Votes} from "../../token/ERC20/extensions/ERC20Votes.trz";
+import {ERC721Votes} from "../../token/ERC721/extensions/ERC721Votes.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
 
 abstract contract ERC20VotesTimestampMock is ERC20Votes {
     function clock() public view virtual override returns (uint48) {

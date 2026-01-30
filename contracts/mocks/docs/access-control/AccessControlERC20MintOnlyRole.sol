@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {AccessControl} from "../../../access/AccessControl.sol";
-import {ERC20} from "../../../token/ERC20/ERC20.sol";
+import {AccessControl} from "../../../access/AccessControl.trz";
+import {ERC20} from "../../../token/ERC20/ERC20.trz";
 
 contract AccessControlERC20Mint is ERC20, AccessControl {
     bytes32 public constant MINTER_ROLE = keccak256("MINTER_ROLE");

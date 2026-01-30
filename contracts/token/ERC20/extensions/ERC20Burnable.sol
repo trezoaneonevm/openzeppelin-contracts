@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Burnable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Burnable.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC20} from "../ERC20.sol";
-import {Context} from "../../../utils/Context.sol";
+import {ERC20} from "../ERC20.trz";
+import {Context} from "../../../utils/Context.trz";
 
 /**
  * @dev Extension of {ERC20} that allows token holders to destroy both their own

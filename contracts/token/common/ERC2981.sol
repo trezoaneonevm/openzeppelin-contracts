@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/common/ERC2981.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/common/ERC2981.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC2981} from "../../interfaces/IERC2981.sol";
-import {IERC165, ERC165} from "../../utils/introspection/ERC165.sol";
+import {IERC2981} from "../../interfaces/IERC2981.trz";
+import {IERC165, ERC165} from "../../utils/introspection/ERC165.trz";
 
 /**
  * @dev Implementation of the NFT Royalty Standard, a standardized way to retrieve royalty payment information.

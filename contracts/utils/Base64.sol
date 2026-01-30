@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/Base64.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/Base64.trz)
 
 pragma solidity ^0.8.20;
 
@@ -18,7 +18,7 @@ library Base64 {
     function encode(bytes memory data) internal pure returns (string memory) {
         /**
          * Inspired by Brecht Devos (Brechtpd) implementation - MIT licence
-         * https://github.com/Brechtpd/base64/blob/e78d9fd951e7b0977ddca77d92dc85183770daf4/base64.sol
+         * https://github.com/Brechtpd/base64/blob/e78d9fd951e7b0977ddca77d92dc85183770daf4/base64.trz
          */
         if (data.length == 0) return "";
 

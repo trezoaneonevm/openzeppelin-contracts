@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/IBeacon.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/IBeacon.trz)
 
 pragma solidity ^0.8.20;
 

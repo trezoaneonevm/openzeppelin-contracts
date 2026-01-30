@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {IGovernor, Governor} from "../../../governance/Governor.sol";
-import {GovernorCountingSimple} from "../../../governance/extensions/GovernorCountingSimple.sol";
-import {GovernorVotes} from "../../../governance/extensions/GovernorVotes.sol";
-import {GovernorVotesQuorumFraction} from "../../../governance/extensions/GovernorVotesQuorumFraction.sol";
-import {GovernorTimelockControl} from "../../../governance/extensions/GovernorTimelockControl.sol";
-import {TimelockController} from "../../../governance/TimelockController.sol";
-import {IVotes} from "../../../governance/utils/IVotes.sol";
-import {IERC165} from "../../../interfaces/IERC165.sol";
+import {IGovernor, Governor} from "../../../governance/Governor.trz";
+import {GovernorCountingSimple} from "../../../governance/extensions/GovernorCountingSimple.trz";
+import {GovernorVotes} from "../../../governance/extensions/GovernorVotes.trz";
+import {GovernorVotesQuorumFraction} from "../../../governance/extensions/GovernorVotesQuorumFraction.trz";
+import {GovernorTimelockControl} from "../../../governance/extensions/GovernorTimelockControl.trz";
+import {TimelockController} from "../../../governance/TimelockController.trz";
+import {IVotes} from "../../../governance/utils/IVotes.trz";
+import {IERC165} from "../../../interfaces/IERC165.trz";
 
 contract MyGovernor is
     Governor,

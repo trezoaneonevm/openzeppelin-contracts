@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {Arrays} from "../utils/Arrays.sol";
+import {Arrays} from "../utils/Arrays.trz";
 
 contract Uint256ArraysMock {
     using Arrays for uint256[];

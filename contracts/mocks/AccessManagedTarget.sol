@@ -2,8 +2,8 @@
 
 pragma solidity ^0.8.20;
 
-import {AccessManaged} from "../access/manager/AccessManaged.sol";
-import {StorageSlot} from "../utils/StorageSlot.sol";
+import {AccessManaged} from "../access/manager/AccessManaged.trz";
+import {StorageSlot} from "../utils/StorageSlot.trz";
 
 abstract contract AccessManagedTarget is AccessManaged {
     event CalledRestricted(address caller);

@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 pragma solidity >=0.7.0 <0.9.0;
 
-import "../src/StdCheats.sol";
-import "../src/Test.sol";
-import "../src/StdJson.sol";
+import "../src/StdCheats.trz";
+import "../src/Test.trz";
+import "../src/StdJson.trz";
 
 contract StdCheatsTest is Test {
     Bar test;
@@ -104,23 +104,23 @@ contract StdCheatsTest is Test {
     }
 
     function testDeployCode() public {
-        address deployed = deployCode("StdCheats.t.sol:Bar", bytes(""));
+        address deployed = deployCode("StdCheats.t.trz:Bar", bytes(""));
         assertEq(string(getCode(deployed)), string(getCode(address(test))));
     }
 
     function testDeployCodeNoArgs() public {
-        address deployed = deployCode("StdCheats.t.sol:Bar");
+        address deployed = deployCode("StdCheats.t.trz:Bar");
         assertEq(string(getCode(deployed)), string(getCode(address(test))));
     }
 
     function testDeployCodeVal() public {
-        address deployed = deployCode("StdCheats.t.sol:Bar", bytes(""), 1 ether);
+        address deployed = deployCode("StdCheats.t.trz:Bar", bytes(""), 1 ether);
         assertEq(string(getCode(deployed)), string(getCode(address(test))));
         assertEq(deployed.balance, 1 ether);
     }
 
     function testDeployCodeValNoArgs() public {
-        address deployed = deployCode("StdCheats.t.sol:Bar", 1 ether);
+        address deployed = deployCode("StdCheats.t.trz:Bar", 1 ether);
         assertEq(string(getCode(deployed)), string(getCode(address(test))));
         assertEq(deployed.balance, 1 ether);
     }
@@ -132,7 +132,7 @@ contract StdCheatsTest is Test {
 
     function testDeployCodeFail() public {
         vm.expectRevert(bytes("StdCheats deployCode(string): Deployment failed."));
-        this.deployCodeHelper("StdCheats.t.sol:RevertingContract");
+        this.deployCodeHelper("StdCheats.t.trz:RevertingContract");
     }
 
     function getCode(address who) internal view returns (bytes memory o_code) {

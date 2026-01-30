@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Permit.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Permit.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC20Permit} from "./IERC20Permit.sol";
-import {ERC20} from "../ERC20.sol";
-import {ECDSA} from "../../../utils/cryptography/ECDSA.sol";
-import {EIP712} from "../../../utils/cryptography/EIP712.sol";
-import {Nonces} from "../../../utils/Nonces.sol";
+import {IERC20Permit} from "./IERC20Permit.trz";
+import {ERC20} from "../ERC20.trz";
+import {ECDSA} from "../../../utils/cryptography/ECDSA.trz";
+import {EIP712} from "../../../utils/cryptography/EIP712.trz";
+import {Nonces} from "../../../utils/Nonces.trz";
 
 /**
  * @dev Implementation of the ERC20 Permit extension allowing approvals to be made via signatures, as defined in

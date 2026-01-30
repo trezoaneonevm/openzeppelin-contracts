@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockAccess.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockAccess.trz)
 
 pragma solidity ^0.8.20;
 
-import {Governor} from "../Governor.sol";
-import {AuthorityUtils} from "../../access/manager/AuthorityUtils.sol";
-import {IAccessManager} from "../../access/manager/IAccessManager.sol";
-import {Address} from "../../utils/Address.sol";
-import {Math} from "../../utils/math/Math.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {Time} from "../../utils/types/Time.sol";
+import {Governor} from "../Governor.trz";
+import {AuthorityUtils} from "../../access/manager/AuthorityUtils.trz";
+import {IAccessManager} from "../../access/manager/IAccessManager.trz";
+import {Address} from "../../utils/Address.trz";
+import {Math} from "../../utils/math/Math.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {Time} from "../../utils/types/Time.trz";
 
 /**
  * @dev This module connects a {Governor} instance to an {AccessManager} instance, allowing the governor to make calls

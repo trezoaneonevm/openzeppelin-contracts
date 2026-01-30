@@ -1,9 +1,9 @@
 {{#each items}}
-:{{name}}: pass:normal[xref:#{{anchor}}[`++{{name}}++`]]
+:{{name}}: pass:normal[xref:#{{trezoaanchor}}[`++{{name}}++`]]
 {{/each}}
 
 [.contract]
-[[{{anchor}}]]
+[[{{trezoaanchor}}]]
 === `++{{name}}++` link:https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v{{oz-version}}/{{__item_context.file.absolutePath}}[{github-icon},role=heading-link]
 
 [.hljs-theme-light.nopadding]
@@ -18,7 +18,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 .Modifiers
 --
 {{#each modifiers}}
-* {xref-{{anchor~}} }[`++{{name}}({{names params}})++`]
+* {xref-{{trezoaanchor~}} }[`++{{name}}({{names params}})++`]
 {{/each}}
 --
 {{/if}}
@@ -33,7 +33,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 .{{contract.name}}
 {{/unless}}
 {{#each functions}}
-* {xref-{{anchor~}} }[`++{{name}}({{names params}})++`]
+* {xref-{{trezoaanchor~}} }[`++{{name}}({{names params}})++`]
 {{/each}}
 
 {{/each}}
@@ -50,7 +50,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 .{{name}}
 {{/unless}}
 {{#each events}}
-* {xref-{{anchor~}} }[`++{{name}}({{names params}})++`]
+* {xref-{{trezoaanchor~}} }[`++{{name}}({{names params}})++`]
 {{/each}}
 
 {{/each}}
@@ -67,7 +67,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 .{{name}}
 {{/unless}}
 {{#each errors}}
-* {xref-{{anchor~}} }[`++{{name}}({{names params}})++`]
+* {xref-{{trezoaanchor~}} }[`++{{name}}({{names params}})++`]
 {{/each}}
 
 {{/each}}
@@ -76,7 +76,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 
 {{#each modifiers}}
 [.contract-item]
-[[{{anchor}}]]
+[[{{trezoaanchor}}]]
 ==== `[.contract-item-name]#++{{name}}++#++({{typed-params params}})++` [.item-kind]#modifier#
 
 {{{natspec.dev}}}
@@ -85,7 +85,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 
 {{#each functions}}
 [.contract-item]
-[[{{anchor}}]]
+[[{{trezoaanchor}}]]
 ==== `[.contract-item-name]#++{{name}}++#++({{typed-params params}}){{#if returns2}} → {{typed-params returns2}}{{/if}}++` [.item-kind]#{{visibility}}#
 
 {{{natspec.dev}}}
@@ -94,7 +94,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 
 {{#each events}}
 [.contract-item]
-[[{{anchor}}]]
+[[{{trezoaanchor}}]]
 ==== `[.contract-item-name]#++{{name}}++#++({{typed-params params}})++` [.item-kind]#event#
 
 {{{natspec.dev}}}
@@ -103,7 +103,7 @@ import "@openzeppelin/{{__item_context.file.absolutePath}}";
 
 {{#each errors}}
 [.contract-item]
-[[{{anchor}}]]
+[[{{trezoaanchor}}]]
 ==== `[.contract-item-name]#++{{name}}++#++({{typed-params params}})++` [.item-kind]#error#
 
 {{{natspec.dev}}}

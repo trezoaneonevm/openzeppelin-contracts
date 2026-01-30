@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {Initializable} from "../proxy/utils/Initializable.sol";
+import {Initializable} from "../proxy/utils/Initializable.trz";
 
 contract Implementation1 is Initializable {
     uint256 internal _value;

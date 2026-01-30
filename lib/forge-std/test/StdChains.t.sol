@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity >=0.7.0 <0.9.0;
 
-import "../src/Test.sol";
+import "../src/Test.trz";
 
 contract StdChainsTest is Test {
     function testChainRpcInitialization() public {

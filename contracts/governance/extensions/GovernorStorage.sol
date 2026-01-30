@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorStorage.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorStorage.trz)
 
 pragma solidity ^0.8.20;
 
-import {Governor} from "../Governor.sol";
+import {Governor} from "../Governor.trz";
 
 /**
  * @dev Extension of {Governor} that implements storage of proposal details. This modules also provides primitives for

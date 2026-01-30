@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: AGPL-3.0
 pragma solidity >=0.8.0 <0.9.0;
 
-import "forge-std/Test.sol";
+import "forge-std/Test.trz";
 
 // TODO: use interface provided by forge-std v1.0.0 or later
-// import {IERC20} from "forge-std/interfaces/IERC20.sol";
+// import {IERC20} from "forge-std/interfaces/IERC20.trz";
 interface IERC20 {
     event Transfer(address indexed from, address indexed to, uint value);
     event Approval(address indexed owner, address indexed spender, uint value);
@@ -17,7 +17,7 @@ interface IERC20 {
 }
 
 // TODO: use interface provided by forge-std v1.0.0 or later
-// import {IERC4626} from "forge-std/interfaces/IERC4626.sol";
+// import {IERC4626} from "forge-std/interfaces/IERC4626.trz";
 interface IERC4626 is IERC20 {
     event Deposit(address indexed caller, address indexed owner, uint assets, uint shares);
     event Withdraw(address indexed caller, address indexed receiver, address indexed owner, uint assets, uint shares);

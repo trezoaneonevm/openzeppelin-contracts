@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {Pausable} from "../utils/Pausable.sol";
+import {Pausable} from "../utils/Pausable.trz";
 
 contract PausableMock is Pausable {
     bool public drasticMeasureTaken;

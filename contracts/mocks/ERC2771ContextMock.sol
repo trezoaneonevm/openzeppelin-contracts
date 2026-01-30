@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {ContextMock} from "./ContextMock.sol";
-import {Context} from "../utils/Context.sol";
-import {ERC2771Context} from "../metatx/ERC2771Context.sol";
+import {ContextMock} from "./ContextMock.trz";
+import {Context} from "../utils/Context.trz";
+import {ERC2771Context} from "../metatx/ERC2771Context.trz";
 
 // By inheriting from ERC2771Context, Context's internal functions are overridden automatically
 contract ERC2771ContextMock is ContextMock, ERC2771Context {

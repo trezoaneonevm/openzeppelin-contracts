@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorVotes.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorVotes.trz)
 
 pragma solidity ^0.8.20;
 
-import {Governor} from "../Governor.sol";
-import {IVotes} from "../utils/IVotes.sol";
-import {IERC5805} from "../../interfaces/IERC5805.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {Time} from "../../utils/types/Time.sol";
+import {Governor} from "../Governor.trz";
+import {IVotes} from "../utils/IVotes.trz";
+import {IERC5805} from "../../interfaces/IERC5805.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {Time} from "../../utils/types/Time.trz";
 
 /**
  * @dev Extension of {Governor} for voting weight extraction from an {ERC20Votes} token, or since v4.5 an {ERC721Votes}

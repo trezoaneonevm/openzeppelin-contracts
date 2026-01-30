@@ -2,12 +2,12 @@
 
 pragma solidity ^0.8.19;
 
-import {IGovernor, Governor} from "../../governance/Governor.sol";
-import {GovernorTimelockControl} from "../../governance/extensions/GovernorTimelockControl.sol";
-import {GovernorSettings} from "../../governance/extensions/GovernorSettings.sol";
-import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.sol";
-import {GovernorVotesQuorumFraction} from "../../governance/extensions/GovernorVotesQuorumFraction.sol";
-import {GovernorStorage} from "../../governance/extensions/GovernorStorage.sol";
+import {IGovernor, Governor} from "../../governance/Governor.trz";
+import {GovernorTimelockControl} from "../../governance/extensions/GovernorTimelockControl.trz";
+import {GovernorSettings} from "../../governance/extensions/GovernorSettings.trz";
+import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.trz";
+import {GovernorVotesQuorumFraction} from "../../governance/extensions/GovernorVotesQuorumFraction.trz";
+import {GovernorStorage} from "../../governance/extensions/GovernorStorage.trz";
 
 abstract contract GovernorStorageMock is
     GovernorSettings,

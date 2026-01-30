@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC721URIStorage} from "../../token/ERC721/extensions/ERC721URIStorage.sol";
+import {ERC721URIStorage} from "../../token/ERC721/extensions/ERC721URIStorage.trz";
 
 abstract contract ERC721URIStorageMock is ERC721URIStorage {
     string private _baseTokenURI;

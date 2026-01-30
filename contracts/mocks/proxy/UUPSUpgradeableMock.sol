@@ -2,8 +2,8 @@
 
 pragma solidity ^0.8.20;
 
-import {UUPSUpgradeable} from "../../proxy/utils/UUPSUpgradeable.sol";
-import {ERC1967Utils} from "../../proxy/ERC1967/ERC1967Utils.sol";
+import {UUPSUpgradeable} from "../../proxy/utils/UUPSUpgradeable.trz";
+import {ERC1967Utils} from "../../proxy/ERC1967/ERC1967Utils.trz";
 
 contract NonUpgradeableMock {
     uint256 internal _counter;

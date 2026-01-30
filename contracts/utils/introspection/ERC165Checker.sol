@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/introspection/ERC165Checker.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/introspection/ERC165Checker.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC165} from "./IERC165.sol";
+import {IERC165} from "./IERC165.trz";
 
 /**
  * @dev Library used to query support of an interface declared via {IERC165}.

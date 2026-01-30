@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/Arrays.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/Arrays.trz)
 
 pragma solidity ^0.8.20;
 
-import {StorageSlot} from "./StorageSlot.sol";
-import {Math} from "./math/Math.sol";
+import {StorageSlot} from "./StorageSlot.trz";
+import {Math} from "./math/Math.trz";
 
 /**
  * @dev Collection of functions related to array types.

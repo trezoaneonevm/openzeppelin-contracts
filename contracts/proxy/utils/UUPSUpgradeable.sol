@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/utils/UUPSUpgradeable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/utils/UUPSUpgradeable.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC1822Proxiable} from "../../interfaces/draft-IERC1822.sol";
-import {ERC1967Utils} from "../ERC1967/ERC1967Utils.sol";
+import {IERC1822Proxiable} from "../../interfaces/draft-IERC1822.trz";
+import {ERC1967Utils} from "../ERC1967/ERC1967Utils.trz";
 
 /**
  * @dev An upgradeability mechanism designed for UUPS proxies. The functions included here can perform an upgrade of an

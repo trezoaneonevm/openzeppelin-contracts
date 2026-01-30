@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {Votes} from "../governance/utils/Votes.sol";
+import {Votes} from "../governance/utils/Votes.trz";
 
 abstract contract VotesMock is Votes {
     mapping(address voter => uint256) private _votingUnits;

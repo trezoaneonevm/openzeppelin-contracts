@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {Initializable} from "../proxy/utils/Initializable.sol";
+import {Initializable} from "../proxy/utils/Initializable.trz";
 
 // Sample contracts showing upgradeability with multiple inheritance.
 // Child contract inherits from Father and Mother contracts, and Father extends from Gramps.

@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20FlashMint.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20FlashMint.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC3156FlashBorrower} from "../../../interfaces/IERC3156FlashBorrower.sol";
-import {IERC3156FlashLender} from "../../../interfaces/IERC3156FlashLender.sol";
-import {ERC20} from "../ERC20.sol";
+import {IERC3156FlashBorrower} from "../../../interfaces/IERC3156FlashBorrower.trz";
+import {IERC3156FlashLender} from "../../../interfaces/IERC3156FlashLender.trz";
+import {ERC20} from "../ERC20.trz";
 
 /**
  * @dev Implementation of the ERC3156 Flash loans extension, as defined in

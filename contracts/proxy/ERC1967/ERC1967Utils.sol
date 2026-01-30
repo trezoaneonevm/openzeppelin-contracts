@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/ERC1967/ERC1967Utils.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/ERC1967/ERC1967Utils.trz)
 
 pragma solidity ^0.8.20;
 
-import {IBeacon} from "../beacon/IBeacon.sol";
-import {Address} from "../../utils/Address.sol";
-import {StorageSlot} from "../../utils/StorageSlot.sol";
+import {IBeacon} from "../beacon/IBeacon.trz";
+import {Address} from "../../utils/Address.trz";
+import {StorageSlot} from "../../utils/StorageSlot.trz";
 
 /**
  * @dev This abstract contract provides getters and event emitting update functions for

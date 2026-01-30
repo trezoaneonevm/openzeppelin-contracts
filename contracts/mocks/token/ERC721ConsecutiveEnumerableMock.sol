@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../../token/ERC721/ERC721.sol";
-import {ERC721Consecutive} from "../../token/ERC721/extensions/ERC721Consecutive.sol";
-import {ERC721Enumerable} from "../../token/ERC721/extensions/ERC721Enumerable.sol";
+import {ERC721} from "../../token/ERC721/ERC721.trz";
+import {ERC721Consecutive} from "../../token/ERC721/extensions/ERC721Consecutive.trz";
+import {ERC721Enumerable} from "../../token/ERC721/extensions/ERC721Enumerable.trz";
 
 contract ERC721ConsecutiveEnumerableMock is ERC721Consecutive, ERC721Enumerable {
     constructor(

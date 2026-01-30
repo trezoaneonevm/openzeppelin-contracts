@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/cryptography/MessageHashUtils.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/cryptography/MessageHashUtils.trz)
 
 pragma solidity ^0.8.20;
 
-import {Strings} from "../Strings.sol";
+import {Strings} from "../Strings.trz";
 
 /**
  * @dev Signature message hash utilities for producing digests to be consumed by {ECDSA} recovery or signing.

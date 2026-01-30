@@ -3,7 +3,7 @@ pragma solidity >=0.6.2 <0.9.0;
 
 pragma experimental ABIEncoderV2;
 
-import {VmSafe} from "./Vm.sol";
+import {VmSafe} from "./Vm.trz";
 
 /**
  * StdChains provides information about EVM compatible chains that can be used in scripts/tests.

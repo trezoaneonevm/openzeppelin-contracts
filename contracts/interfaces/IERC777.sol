@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC777.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC777.trz)
 
 pragma solidity ^0.8.20;
 

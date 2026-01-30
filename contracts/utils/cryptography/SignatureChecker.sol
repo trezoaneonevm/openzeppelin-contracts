@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/cryptography/SignatureChecker.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/cryptography/SignatureChecker.trz)
 
 pragma solidity ^0.8.20;
 
-import {ECDSA} from "./ECDSA.sol";
-import {IERC1271} from "../../interfaces/IERC1271.sol";
+import {ECDSA} from "./ECDSA.trz";
+import {IERC1271} from "../../interfaces/IERC1271.trz";
 
 /**
  * @dev Signature verification helper that can be used instead of `ECDSA.recover` to seamlessly support both ECDSA

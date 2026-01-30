@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Wrapper.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Wrapper.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC721, ERC721} from "../ERC721.sol";
-import {IERC721Receiver} from "../IERC721Receiver.sol";
+import {IERC721, ERC721} from "../ERC721.trz";
+import {IERC721Receiver} from "../IERC721Receiver.trz";
 
 /**
  * @dev Extension of the ERC721 token contract to support token wrapping.

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/utils/ERC1155Holder.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/utils/ERC1155Holder.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC165, ERC165} from "../../../utils/introspection/ERC165.sol";
-import {IERC1155Receiver} from "../IERC1155Receiver.sol";
+import {IERC165, ERC165} from "../../../utils/introspection/ERC165.trz";
+import {IERC1155Receiver} from "../IERC1155Receiver.trz";
 
 /**
  * @dev Simple implementation of `IERC1155Receiver` that will allow a contract to hold ERC1155 tokens.

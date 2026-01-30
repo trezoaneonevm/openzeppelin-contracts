@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/TimelockController.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/TimelockController.trz)
 
 pragma solidity ^0.8.20;
 
-import {AccessControl} from "../access/AccessControl.sol";
-import {ERC721Holder} from "../token/ERC721/utils/ERC721Holder.sol";
-import {ERC1155Holder} from "../token/ERC1155/utils/ERC1155Holder.sol";
-import {Address} from "../utils/Address.sol";
+import {AccessControl} from "../access/AccessControl.trz";
+import {ERC721Holder} from "../token/ERC721/utils/ERC721Holder.trz";
+import {ERC1155Holder} from "../token/ERC1155/utils/ERC1155Holder.trz";
+import {Address} from "../utils/Address.trz";
 
 /**
  * @dev Contract module which acts as a timelocked controller. When set as the

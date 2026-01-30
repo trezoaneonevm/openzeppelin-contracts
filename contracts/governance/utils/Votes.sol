@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/utils/Votes.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/utils/Votes.trz)
 pragma solidity ^0.8.20;
 
-import {IERC5805} from "../../interfaces/IERC5805.sol";
-import {Context} from "../../utils/Context.sol";
-import {Nonces} from "../../utils/Nonces.sol";
-import {EIP712} from "../../utils/cryptography/EIP712.sol";
-import {Checkpoints} from "../../utils/structs/Checkpoints.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {ECDSA} from "../../utils/cryptography/ECDSA.sol";
-import {Time} from "../../utils/types/Time.sol";
+import {IERC5805} from "../../interfaces/IERC5805.trz";
+import {Context} from "../../utils/Context.trz";
+import {Nonces} from "../../utils/Nonces.trz";
+import {EIP712} from "../../utils/cryptography/EIP712.trz";
+import {Checkpoints} from "../../utils/structs/Checkpoints.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {ECDSA} from "../../utils/cryptography/ECDSA.trz";
+import {Time} from "../../utils/types/Time.trz";
 
 /**
  * @dev This is a base abstract contract that tracks voting units, which are a measure of voting power that can be

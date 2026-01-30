@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorVotesQuorumFraction.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorVotesQuorumFraction.trz)
 
 pragma solidity ^0.8.20;
 
-import {GovernorVotes} from "./GovernorVotes.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {Checkpoints} from "../../utils/structs/Checkpoints.sol";
+import {GovernorVotes} from "./GovernorVotes.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {Checkpoints} from "../../utils/structs/Checkpoints.trz";
 
 /**
  * @dev Extension of {Governor} for voting weight extraction from an {ERC20Votes} token and a quorum expressed as a

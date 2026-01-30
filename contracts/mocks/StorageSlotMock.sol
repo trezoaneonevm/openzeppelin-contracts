@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {StorageSlot} from "../utils/StorageSlot.sol";
+import {StorageSlot} from "../utils/StorageSlot.trz";
 
 contract StorageSlotMock {
     using StorageSlot for *;

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/UpgradeableBeacon.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/beacon/UpgradeableBeacon.trz)
 
 pragma solidity ^0.8.20;
 
-import {IBeacon} from "./IBeacon.sol";
-import {Ownable} from "../../access/Ownable.sol";
+import {IBeacon} from "./IBeacon.trz";
+import {Ownable} from "../../access/Ownable.trz";
 
 /**
  * @dev This contract is used in conjunction with one or more instances of {BeaconProxy} to determine their

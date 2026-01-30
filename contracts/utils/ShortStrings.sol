@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/ShortStrings.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/ShortStrings.trz)
 
 pragma solidity ^0.8.20;
 
-import {StorageSlot} from "./StorageSlot.sol";
+import {StorageSlot} from "./StorageSlot.trz";
 
 // | string  | 0xAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA   |
 // | length  | 0x                                                              BB |

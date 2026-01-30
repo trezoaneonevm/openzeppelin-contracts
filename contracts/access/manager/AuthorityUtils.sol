@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AuthorityUtils.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AuthorityUtils.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAuthority} from "./IAuthority.sol";
+import {IAuthority} from "./IAuthority.trz";
 
 library AuthorityUtils {
     /**

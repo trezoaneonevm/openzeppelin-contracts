@@ -2,7 +2,7 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC20MulticallMock} from "./token/ERC20MulticallMock.sol";
+import {ERC20MulticallMock} from "./token/ERC20MulticallMock.trz";
 
 contract MulticallTest {
     function checkReturnValues(

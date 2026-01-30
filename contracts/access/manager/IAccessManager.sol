@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/IAccessManager.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/IAccessManager.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAccessManaged} from "./IAccessManaged.sol";
-import {Time} from "../../utils/types/Time.sol";
+import {IAccessManaged} from "./IAccessManaged.trz";
+import {Time} from "../../utils/types/Time.trz";
 
 interface IAccessManager {
     /**

@@ -2,10 +2,10 @@
 
 pragma solidity ^0.8.20;
 
-import {IERC20} from "../../token/ERC20/IERC20.sol";
-import {ERC4626} from "../../token/ERC20/extensions/ERC4626.sol";
-import {SafeERC20} from "../../token/ERC20/utils/SafeERC20.sol";
-import {Math} from "../../utils/math/Math.sol";
+import {IERC20} from "../../token/ERC20/IERC20.trz";
+import {ERC4626} from "../../token/ERC20/extensions/ERC4626.trz";
+import {SafeERC20} from "../../token/ERC20/utils/SafeERC20.trz";
+import {Math} from "../../utils/math/Math.trz";
 
 /// @dev ERC4626 vault with entry/exit fees expressed in https://en.wikipedia.org/wiki/Basis_point[basis point (bp)].
 abstract contract ERC4626Fees is ERC4626 {

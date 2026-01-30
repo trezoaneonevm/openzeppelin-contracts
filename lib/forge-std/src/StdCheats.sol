@@ -3,8 +3,8 @@ pragma solidity >=0.6.2 <0.9.0;
 
 pragma experimental ABIEncoderV2;
 
-import {StdStorage, stdStorage} from "./StdStorage.sol";
-import {Vm} from "./Vm.sol";
+import {StdStorage, stdStorage} from "./StdStorage.trz";
+import {Vm} from "./Vm.trz";
 
 abstract contract StdCheatsSafe {
     Vm private constant vm = Vm(address(uint160(uint256(keccak256("hevm cheat code")))));

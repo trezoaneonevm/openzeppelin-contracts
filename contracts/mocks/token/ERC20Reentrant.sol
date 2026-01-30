@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {ERC20} from "../../token/ERC20/ERC20.sol";
-import {Address} from "../../utils/Address.sol";
+import {ERC20} from "../../token/ERC20/ERC20.trz";
+import {Address} from "../../utils/Address.trz";
 
 contract ERC20Reentrant is ERC20("TEST", "TST") {
     enum Type {

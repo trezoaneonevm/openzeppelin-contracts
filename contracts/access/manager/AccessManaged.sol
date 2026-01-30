@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AccessManaged.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AccessManaged.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAuthority} from "./IAuthority.sol";
-import {AuthorityUtils} from "./AuthorityUtils.sol";
-import {IAccessManager} from "./IAccessManager.sol";
-import {IAccessManaged} from "./IAccessManaged.sol";
-import {Context} from "../../utils/Context.sol";
+import {IAuthority} from "./IAuthority.trz";
+import {AuthorityUtils} from "./AuthorityUtils.trz";
+import {IAccessManager} from "./IAccessManager.trz";
+import {IAccessManaged} from "./IAccessManaged.trz";
+import {Context} from "../../utils/Context.trz";
 
 /**
  * @dev This contract module makes available a {restricted} modifier. Functions decorated with this modifier will be

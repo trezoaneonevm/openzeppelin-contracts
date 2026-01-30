@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockCompound.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorTimelockCompound.trz)
 
 pragma solidity ^0.8.20;
 
-import {IGovernor, Governor} from "../Governor.sol";
-import {ICompoundTimelock} from "../../vendor/compound/ICompoundTimelock.sol";
-import {Address} from "../../utils/Address.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
+import {IGovernor, Governor} from "../Governor.trz";
+import {ICompoundTimelock} from "../../vendor/compound/ICompoundTimelock.trz";
+import {Address} from "../../utils/Address.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
 
 /**
  * @dev Extension of {Governor} that binds the execution process to a Compound Timelock. This adds a delay, enforced by

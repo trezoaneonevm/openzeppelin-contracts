@@ -2,11 +2,11 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC20Permit} from "../../token/ERC20/extensions/ERC20Permit.sol";
-import {Math} from "../../utils/math/Math.sol";
-import {IVotes} from "../../governance/utils/IVotes.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {ECDSA} from "../../utils/cryptography/ECDSA.sol";
+import {ERC20Permit} from "../../token/ERC20/extensions/ERC20Permit.trz";
+import {Math} from "../../utils/math/Math.trz";
+import {IVotes} from "../../governance/utils/IVotes.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {ECDSA} from "../../utils/cryptography/ECDSA.trz";
 
 /**
  * @dev Copied from the master branch at commit 86de1e8b6c3fa6b4efa4a5435869d2521be0f5f5

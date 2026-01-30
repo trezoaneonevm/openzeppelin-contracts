@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Pausable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Pausable.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../ERC721.sol";
-import {Pausable} from "../../../utils/Pausable.sol";
+import {ERC721} from "../ERC721.trz";
+import {Pausable} from "../../../utils/Pausable.trz";
 
 /**
  * @dev ERC721 token with pausable token transfers, minting and burning.

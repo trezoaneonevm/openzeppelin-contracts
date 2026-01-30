@@ -2,8 +2,8 @@
 
 pragma solidity ^0.8.20;
 
-import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.sol";
-import {GovernorVotes} from "../../governance/extensions/GovernorVotes.sol";
+import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.trz";
+import {GovernorVotes} from "../../governance/extensions/GovernorVotes.trz";
 
 abstract contract GovernorVoteMocks is GovernorVotes, GovernorCountingSimple {
     function quorum(uint256) public pure override returns (uint256) {

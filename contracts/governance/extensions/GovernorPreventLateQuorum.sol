@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorPreventLateQuorum.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (governance/extensions/GovernorPreventLateQuorum.trz)
 
 pragma solidity ^0.8.20;
 
-import {Governor} from "../Governor.sol";
-import {Math} from "../../utils/math/Math.sol";
+import {Governor} from "../Governor.trz";
+import {Math} from "../../utils/math/Math.trz";
 
 /**
  * @dev A module that ensures there is a minimum voting period after quorum is reached. This prevents a large voter from

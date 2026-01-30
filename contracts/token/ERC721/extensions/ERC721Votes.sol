@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Votes.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/extensions/ERC721Votes.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../ERC721.sol";
-import {Votes} from "../../../governance/utils/Votes.sol";
+import {ERC721} from "../ERC721.trz";
+import {Votes} from "../../../governance/utils/Votes.trz";
 
 /**
  * @dev Extension of ERC721 to support voting and delegation as implemented by {Votes}, where each individual NFT counts

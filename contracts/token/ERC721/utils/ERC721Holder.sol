@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/utils/ERC721Holder.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC721/utils/ERC721Holder.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC721Receiver} from "../IERC721Receiver.sol";
+import {IERC721Receiver} from "../IERC721Receiver.trz";
 
 /**
  * @dev Implementation of the {IERC721Receiver} interface.

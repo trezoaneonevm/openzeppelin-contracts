@@ -2,8 +2,8 @@
 
 pragma solidity ^0.8.20;
 
-import {ReentrancyGuard} from "../utils/ReentrancyGuard.sol";
-import {ReentrancyAttack} from "./ReentrancyAttack.sol";
+import {ReentrancyGuard} from "../utils/ReentrancyGuard.trz";
+import {ReentrancyAttack} from "./ReentrancyAttack.trz";
 
 contract ReentrancyMock is ReentrancyGuard {
     uint256 public counter;

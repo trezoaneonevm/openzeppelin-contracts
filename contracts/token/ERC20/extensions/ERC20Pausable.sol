@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Pausable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Pausable.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC20} from "../ERC20.sol";
-import {Pausable} from "../../../utils/Pausable.sol";
+import {ERC20} from "../ERC20.trz";
+import {Pausable} from "../../../utils/Pausable.trz";
 
 /**
  * @dev ERC20 token with pausable token transfers, minting and burning.

@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/AccessControlEnumerable.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/AccessControlEnumerable.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAccessControlEnumerable} from "./IAccessControlEnumerable.sol";
-import {AccessControl} from "../AccessControl.sol";
-import {EnumerableSet} from "../../utils/structs/EnumerableSet.sol";
+import {IAccessControlEnumerable} from "./IAccessControlEnumerable.trz";
+import {AccessControl} from "../AccessControl.trz";
+import {EnumerableSet} from "../../utils/structs/EnumerableSet.trz";
 
 /**
  * @dev Extension of {AccessControl} that allows enumerating the members of each role.

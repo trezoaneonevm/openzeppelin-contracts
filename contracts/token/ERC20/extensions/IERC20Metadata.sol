@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/IERC20Metadata.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/IERC20Metadata.trz)
 
 pragma solidity ^0.8.20;
 
-import {IERC20} from "../IERC20.sol";
+import {IERC20} from "../IERC20.trz";
 
 /**
  * @dev Interface for the optional metadata functions from the ERC20 standard.

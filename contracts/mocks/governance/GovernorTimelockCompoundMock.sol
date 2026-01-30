@@ -2,11 +2,11 @@
 
 pragma solidity ^0.8.20;
 
-import {IGovernor, Governor} from "../../governance/Governor.sol";
-import {GovernorTimelockCompound} from "../../governance/extensions/GovernorTimelockCompound.sol";
-import {GovernorSettings} from "../../governance/extensions/GovernorSettings.sol";
-import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.sol";
-import {GovernorVotesQuorumFraction} from "../../governance/extensions/GovernorVotesQuorumFraction.sol";
+import {IGovernor, Governor} from "../../governance/Governor.trz";
+import {GovernorTimelockCompound} from "../../governance/extensions/GovernorTimelockCompound.trz";
+import {GovernorSettings} from "../../governance/extensions/GovernorSettings.trz";
+import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.trz";
+import {GovernorVotesQuorumFraction} from "../../governance/extensions/GovernorVotesQuorumFraction.trz";
 
 abstract contract GovernorTimelockCompoundMock is
     GovernorSettings,

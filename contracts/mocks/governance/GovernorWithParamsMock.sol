@@ -2,9 +2,9 @@
 
 pragma solidity ^0.8.20;
 
-import {Governor} from "../../governance/Governor.sol";
-import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.sol";
-import {GovernorVotes} from "../../governance/extensions/GovernorVotes.sol";
+import {Governor} from "../../governance/Governor.trz";
+import {GovernorCountingSimple} from "../../governance/extensions/GovernorCountingSimple.trz";
+import {GovernorVotes} from "../../governance/extensions/GovernorVotes.trz";
 
 abstract contract GovernorWithParamsMock is GovernorVotes, GovernorCountingSimple {
     event CountParams(uint256 uintParam, string strParam);

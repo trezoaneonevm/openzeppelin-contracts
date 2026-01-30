@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AccessManager.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/manager/AccessManager.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAccessManager} from "./IAccessManager.sol";
-import {IAccessManaged} from "./IAccessManaged.sol";
-import {Address} from "../../utils/Address.sol";
-import {Context} from "../../utils/Context.sol";
-import {Multicall} from "../../utils/Multicall.sol";
-import {Math} from "../../utils/math/Math.sol";
-import {Time} from "../../utils/types/Time.sol";
+import {IAccessManager} from "./IAccessManager.trz";
+import {IAccessManaged} from "./IAccessManaged.trz";
+import {Address} from "../../utils/Address.trz";
+import {Context} from "../../utils/Context.trz";
+import {Multicall} from "../../utils/Multicall.trz";
+import {Math} from "../../utils/math/Math.trz";
+import {Time} from "../../utils/types/Time.trz";
 
 /**
  * @dev AccessManager is a central contract to store the permissions of a system.

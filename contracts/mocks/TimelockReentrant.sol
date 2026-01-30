@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
-import {Address} from "../utils/Address.sol";
+import {Address} from "../utils/Address.trz";
 
 contract TimelockReentrant {
     address private _reenterTarget;

@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (finance/VestingWallet.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (finance/VestingWallet.trz)
 pragma solidity ^0.8.20;
 
-import {IERC20} from "../token/ERC20/IERC20.sol";
-import {SafeERC20} from "../token/ERC20/utils/SafeERC20.sol";
-import {Address} from "../utils/Address.sol";
-import {Context} from "../utils/Context.sol";
-import {Ownable} from "../access/Ownable.sol";
+import {IERC20} from "../token/ERC20/IERC20.trz";
+import {SafeERC20} from "../token/ERC20/utils/SafeERC20.trz";
+import {Address} from "../utils/Address.trz";
+import {Context} from "../utils/Context.trz";
+import {Ownable} from "../access/Ownable.trz";
 
 /**
  * @dev A vesting wallet is an ownable contract that can receive native currency and ERC20 tokens, and release these

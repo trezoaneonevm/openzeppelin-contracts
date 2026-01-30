@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/extensions/ERC1155Supply.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC1155/extensions/ERC1155Supply.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC1155} from "../ERC1155.sol";
+import {ERC1155} from "../ERC1155.trz";
 
 /**
  * @dev Extension of ERC1155 that adds tracking of total supply per id.

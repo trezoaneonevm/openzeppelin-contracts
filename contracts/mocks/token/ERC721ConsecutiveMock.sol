@@ -2,11 +2,11 @@
 
 pragma solidity ^0.8.20;
 
-import {ERC721} from "../../token/ERC721/ERC721.sol";
-import {ERC721Consecutive} from "../../token/ERC721/extensions/ERC721Consecutive.sol";
-import {ERC721Pausable} from "../../token/ERC721/extensions/ERC721Pausable.sol";
-import {ERC721Votes} from "../../token/ERC721/extensions/ERC721Votes.sol";
-import {EIP712} from "../../utils/cryptography/EIP712.sol";
+import {ERC721} from "../../token/ERC721/ERC721.trz";
+import {ERC721Consecutive} from "../../token/ERC721/extensions/ERC721Consecutive.trz";
+import {ERC721Pausable} from "../../token/ERC721/extensions/ERC721Pausable.trz";
+import {ERC721Votes} from "../../token/ERC721/extensions/ERC721Votes.trz";
+import {EIP712} from "../../utils/cryptography/EIP712.trz";
 
 /**
  * @title ERC721ConsecutiveMock

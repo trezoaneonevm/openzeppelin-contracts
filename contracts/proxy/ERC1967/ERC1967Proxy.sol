@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (proxy/ERC1967/ERC1967Proxy.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (proxy/ERC1967/ERC1967Proxy.trz)
 
 pragma solidity ^0.8.20;
 
-import {Proxy} from "../Proxy.sol";
-import {ERC1967Utils} from "./ERC1967Utils.sol";
+import {Proxy} from "../Proxy.trz";
+import {ERC1967Utils} from "./ERC1967Utils.trz";
 
 /**
  * @dev This contract implements an upgradeable proxy. It is upgradeable because calls are delegated to an

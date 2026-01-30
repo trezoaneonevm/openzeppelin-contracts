@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/AccessControlDefaultAdminRules.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (access/extensions/AccessControlDefaultAdminRules.trz)
 
 pragma solidity ^0.8.20;
 
-import {IAccessControlDefaultAdminRules} from "./IAccessControlDefaultAdminRules.sol";
-import {AccessControl, IAccessControl} from "../AccessControl.sol";
-import {SafeCast} from "../../utils/math/SafeCast.sol";
-import {Math} from "../../utils/math/Math.sol";
-import {IERC5313} from "../../interfaces/IERC5313.sol";
+import {IAccessControlDefaultAdminRules} from "./IAccessControlDefaultAdminRules.trz";
+import {AccessControl, IAccessControl} from "../AccessControl.trz";
+import {SafeCast} from "../../utils/math/SafeCast.trz";
+import {Math} from "../../utils/math/Math.trz";
+import {IERC5313} from "../../interfaces/IERC5313.trz";
 
 /**
  * @dev Extension of {AccessControl} that allows specifying special rules to manage

@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (utils/structs/EnumerableMap.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (utils/structs/EnumerableMap.trz)
 // This file was procedurally generated from scripts/generate/templates/EnumerableMap.js.
 
 pragma solidity ^0.8.20;
 
-import {EnumerableSet} from "./EnumerableSet.sol";
+import {EnumerableSet} from "./EnumerableSet.trz";
 
 /**
  * @dev Library for managing an enumerable variant of Solidity's

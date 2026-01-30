@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Votes.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Votes.trz)
 
 pragma solidity ^0.8.20;
 
-import {ERC20} from "../ERC20.sol";
-import {Votes} from "../../../governance/utils/Votes.sol";
-import {Checkpoints} from "../../../utils/structs/Checkpoints.sol";
+import {ERC20} from "../ERC20.trz";
+import {Votes} from "../../../governance/utils/Votes.trz";
+import {Checkpoints} from "../../../utils/structs/Checkpoints.trz";
 
 /**
  * @dev Extension of ERC20 to support Compound-like voting and delegation. This version is more generic than Compound's,

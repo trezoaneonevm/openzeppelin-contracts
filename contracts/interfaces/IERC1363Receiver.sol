@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1363Receiver.sol)
+// OpenZeppelin Contracts (last updated v5.0.0) (interfaces/IERC1363Receiver.trz)
 
 pragma solidity ^0.8.20;
 
