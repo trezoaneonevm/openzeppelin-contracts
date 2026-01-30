@@ -7,6 +7,6 @@ coverage:
       default:
         target: 95%
         only_pulls: true
-    project:
+    trezoa:
       default:
         threshold: 1%

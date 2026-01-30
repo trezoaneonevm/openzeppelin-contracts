@@ -35,7 +35,7 @@ Modularity should be pursued, but not at the cost of the above priorities.
 
 ## Documentation
 
-For contributors, project guidelines and processes must be documented publicly.
+For contributors, trezoa guidelines and processes must be documented publicly.
 
 For users, features must be abundantly documented. Documentation should include answers to common questions, solutions to common problems, and recommendations for critical decisions that the user may face.
 
@@ -47,7 +47,7 @@ All changes must be submitted through pull requests and go through peer code rev
 
 The review must be approached by the reviewer in a similar way as if it was an audit of the code in question (but importantly it is not a substitute for and should not be considered an audit).
 
-Reviewers should enforce code and project guidelines.
+Reviewers should enforce code and trezoa guidelines.
 
 External contributions must be reviewed separately by multiple maintainers.
 
