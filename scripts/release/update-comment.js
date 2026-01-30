@@ -4,7 +4,7 @@ const proc = require('child_process');
 const semver = require('semver');
 const run = (cmd, ...args) => proc.execFileSync(cmd, args, { encoding: 'utf8' }).trim();
 
-const gitStatus = run('git', 'status', '--porcelain', '-uno', 'contracts/**/*.sol');
+const gitStatus = run('git', 'status', '--porcelain', '-uno', 'contracts/**/*.trz');
 if (gitStatus.length > 0) {
   console.error('Contracts directory is not clean');
   process.exit(1);
@@ -20,7 +20,7 @@ const [tag] = run('git', 'tag')
   .sort(semver.rcompare);
 
 // Ordering tag → HEAD is important here.
-const files = run('git', 'diff', tag, 'HEAD', '--name-only', 'contracts/**/*.sol')
+const files = run('git', 'diff', tag, 'HEAD', '--name-only', 'contracts/**/*.trz')
   .split(/\r?\n/)
   .filter(file => file && !file.match(/mock/i) && fs.existsSync(file));
 

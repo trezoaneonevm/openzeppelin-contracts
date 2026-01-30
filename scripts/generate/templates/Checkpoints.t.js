@@ -6,9 +6,9 @@ const { OPTS } = require('./Checkpoints.opts.js');
 const header = `\
 pragma solidity ^0.8.20;
 
-import {Test} from "forge-std/Test.sol";
-import {SafeCast} from "../../../contracts/utils/math/SafeCast.sol";
-import {Checkpoints} from "../../../contracts/utils/structs/Checkpoints.sol";
+import {Test} from "forge-std/Test.trz";
+import {SafeCast} from "../../../contracts/utils/math/SafeCast.trz";
+import {Checkpoints} from "../../../contracts/utils/structs/Checkpoints.trz";
 `;
 
 /* eslint-disable max-len */

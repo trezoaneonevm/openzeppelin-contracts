@@ -11,7 +11,7 @@ tar xf "$TARBALL" -C "$RUNNER_TEMP"
 cd "$RUNNER_TEMP/package"
 
 # Checksum all Solidity files
-find . -type f -name "*.sol" | xargs shasum > "$CHECKSUMS"
+find . -type f -name "*.trz" | xargs shasum > "$CHECKSUMS"
 
 # Back to directory with git contents
 cd "$GITHUB_WORKSPACE/contracts"

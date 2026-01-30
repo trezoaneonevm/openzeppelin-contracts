@@ -8,7 +8,7 @@ internalTask(TASK_TEST_GET_TEST_FILES).setAction(async (args, hre, runSuper) => 
   const { promises: fs } = require('fs');
 
   const hasProxies = await fs
-    .access(path.join(hre.config.paths.sources, 'proxy/Proxy.sol'))
+    .access(path.join(hre.config.paths.sources, 'proxy/Proxy.trz'))
     .then(() => true)
     .catch(() => false);
 

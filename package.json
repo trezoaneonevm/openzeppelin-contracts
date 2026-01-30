@@ -4,7 +4,7 @@
   "version": "5.0.0",
   "private": true,
   "files": [
-    "/contracts/**/*.sol",
+    "/contracts/**/*.trz",
     "!/contracts/mocks/**/*"
   ],
   "scripts": {
@@ -13,12 +13,12 @@
     "docs": "npm run prepare-docs && oz-docs",
     "docs:watch": "oz-docs watch contracts docs/templates docs/config.js",
     "prepare-docs": "scripts/prepare-docs.sh",
-    "lint": "npm run lint:js && npm run lint:sol",
-    "lint:fix": "npm run lint:js:fix && npm run lint:sol:fix",
+    "lint": "npm run lint:js && npm run lint:trz",
+    "lint:fix": "npm run lint:js:fix && npm run lint:trz:fix",
     "lint:js": "prettier --log-level warn --ignore-path .gitignore '**/*.{js,ts}' --check && eslint --ignore-path .gitignore .",
     "lint:js:fix": "prettier --log-level warn --ignore-path .gitignore '**/*.{js,ts}' --write && eslint --ignore-path .gitignore . --fix",
-    "lint:sol": "prettier --log-level warn --ignore-path .gitignore '{contracts,test}/**/*.sol' --check && solhint '{contracts,test}/**/*.sol'",
-    "lint:sol:fix": "prettier --log-level warn --ignore-path .gitignore '{contracts,test}/**/*.sol' --write",
+    "lint:trz": "prettier --log-level warn --ignore-path .gitignore '{contracts,test}/**/*.trz' --check && solhint '{contracts,test}/**/*.trz'",
+    "lint:trz:fix": "prettier --log-level warn --ignore-path .gitignore '{contracts,test}/**/*.trz' --write",
     "clean": "hardhat clean && rimraf build contracts/build",
     "prepack": "scripts/prepack.sh",
     "generate": "scripts/generate/run.js",

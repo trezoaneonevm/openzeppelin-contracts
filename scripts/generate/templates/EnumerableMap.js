@@ -12,7 +12,7 @@ const TYPES = [
 const header = `\
 pragma solidity ^0.8.20;
 
-import {EnumerableSet} from "./EnumerableSet.sol";
+import {EnumerableSet} from "./EnumerableSet.trz";
 
 /**
  * @dev Library for managing an enumerable variant of Solidity's

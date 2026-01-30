@@ -30,14 +30,14 @@ fi
 # -q: partial transpilation using @openzeppelin/contracts as peer project
 npx @openzeppelin/upgrade-safe-transpiler -D \
   -b "$build_info" \
-  -i contracts/proxy/utils/Initializable.sol \
+  -i contracts/proxy/utils/Initializable.trz \
   -x 'contracts-exposed/**/*' \
   -x 'contracts/proxy/**/*' \
-  -x '!contracts/proxy/Clones.sol' \
-  -x '!contracts/proxy/ERC1967/ERC1967Storage.sol' \
-  -x '!contracts/proxy/ERC1967/ERC1967Utils.sol' \
-  -x '!contracts/proxy/utils/UUPSUpgradeable.sol' \
-  -x '!contracts/proxy/beacon/IBeacon.sol' \
+  -x '!contracts/proxy/Clones.trz' \
+  -x '!contracts/proxy/ERC1967/ERC1967Storage.trz' \
+  -x '!contracts/proxy/ERC1967/ERC1967Utils.trz' \
+  -x '!contracts/proxy/utils/UUPSUpgradeable.trz' \
+  -x '!contracts/proxy/beacon/IBeacon.trz' \
   -p 'contracts/**/presets/**/*' \
   -n \
   -N 'contracts/mocks/**/*' \

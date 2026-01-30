@@ -57,16 +57,16 @@ $ forge install a16z/erc4626-tests
 
 [erc4626-tests]: <https://github.com/a16z/erc4626-tests>
 
-**Step 2**: Extend the abstract test contract [`ERC4626Test`](ERC4626.test.sol) with your own custom vault setup method, for example:
+**Step 2**: Extend the abstract test contract [`ERC4626Test`](ERC4626.test.trz) with your own custom vault setup method, for example:
 
 ```solidity
 // SPDX-License-Identifier: AGPL-3.0
 pragma solidity >=0.8.0 <0.9.0;
 
-import "erc4626-tests/ERC4626.test.sol";
+import "erc4626-tests/ERC4626.test.trz";
 
-import { ERC20Mock   } from "/path/to/mocks/ERC20Mock.sol";
-import { ERC4626Mock } from "/path/to/mocks/ERC4626Mock.sol";
+import { ERC20Mock   } from "/path/to/mocks/ERC20Mock.trz";
+import { ERC4626Mock } from "/path/to/mocks/ERC4626Mock.trz";
 
 contract ERC4626StdTest is ERC4626Test {
     function setUp() public override {
@@ -104,9 +104,9 @@ Below are examples of adding these property tests to existing ERC4626 vaults:
 - [Revenue Distribution Token] [[diff](https://github.com/daejunpark/revenue-distribution-token/pull/1/files)]
 - [Yield Daddy ERC4626 wrappers] [[diff](https://github.com/daejunpark/yield-daddy/pull/1/files)][^bug]
 
-[OpenZeppelin ERC4626]: <https://github.com/OpenZeppelin/openzeppelin-contracts/blob/a1948250ab8c441f6d327a65754cb20d2b1b4554/contracts/token/ERC20/extensions/ERC4626.sol>
-[Solmate ERC4626]: <https://github.com/transmissions11/solmate/blob/c2594bf4635ad773a8f4763e20b7e79582e41535/src/mixins/ERC4626.sol>
-[Revenue Distribution Token]: <https://github.com/maple-labs/revenue-distribution-token/blob/be9592fd72bfa7142a217507f2d5500a7856329e/contracts/RevenueDistributionToken.sol>
+[OpenZeppelin ERC4626]: <https://github.com/OpenZeppelin/openzeppelin-contracts/blob/a1948250ab8c441f6d327a65754cb20d2b1b4554/contracts/token/ERC20/extensions/ERC4626.trz>
+[Solmate ERC4626]: <https://github.com/transmissions11/solmate/blob/c2594bf4635ad773a8f4763e20b7e79582e41535/src/mixins/ERC4626.trz>
+[Revenue Distribution Token]: <https://github.com/maple-labs/revenue-distribution-token/blob/be9592fd72bfa7142a217507f2d5500a7856329e/contracts/RevenueDistributionToken.trz>
 [Yield Daddy ERC4626 wrappers]: <https://github.com/timeless-fi/yield-daddy>
 
 [^bug]: Our property tests indeed revealed an [issue](https://github.com/timeless-fi/yield-daddy/issues/7) in their eToken testing mock contract. The tests passed after it is [fixed](https://github.com/daejunpark/yield-daddy/commit/721cf4bd766805fd409455434aa5fd1a9b2df25c).

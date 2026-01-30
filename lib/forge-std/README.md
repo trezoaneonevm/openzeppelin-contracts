@@ -21,7 +21,7 @@ See the contract itself for all error codes.
 
 ```solidity
 
-import "forge-std/Test.sol";
+import "forge-std/Test.trz";
 
 contract TestContract is Test {
     ErrorsTest test;
@@ -62,7 +62,7 @@ struct T {
 #### Example usage
 
 ```solidity
-import "forge-std/Test.sol";
+import "forge-std/Test.trz";
 
 contract TestContract is Test {
     using stdStorage for StdStorage;
@@ -174,7 +174,7 @@ This is a wrapper over miscellaneous cheatcodes that need wrappers to be more de
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
-import "forge-std/Test.sol";
+import "forge-std/Test.trz";
 
 // Inherit the stdCheats
 contract StdCheatsTest is Test {
@@ -222,25 +222,25 @@ Expand upon the assertion functions from the `DSTest` library.
 ### `console.log`
 
 Usage follows the same format as [Hardhat](https://hardhat.org/hardhat-network/reference/#console-log).
-It's recommended to use `console2.sol` as shown below, as this will show the decoded logs in Forge traces.
+It's recommended to use `console2.trz` as shown below, as this will show the decoded logs in Forge traces.
 
 ```solidity
-// import it indirectly via Test.sol
-import "forge-std/Test.sol";
+// import it indirectly via Test.trz
+import "forge-std/Test.trz";
 // or directly import it
-import "forge-std/console2.sol";
+import "forge-std/console2.trz";
 ...
 console2.log(someValue);
 ```
 
-If you need compatibility with Hardhat, you must use the standard `console.sol` instead.
-Due to a bug in `console.sol`, logs that use `uint256` or `int256` types will not be properly decoded in Forge traces.
+If you need compatibility with Hardhat, you must use the standard `console.trz` instead.
+Due to a bug in `console.trz`, logs that use `uint256` or `int256` types will not be properly decoded in Forge traces.
 
 ```solidity
-// import it indirectly via Test.sol
-import "forge-std/Test.sol";
+// import it indirectly via Test.trz
+import "forge-std/Test.trz";
 // or directly import it
-import "forge-std/console.sol";
+import "forge-std/console.trz";
 ...
 console.log(someValue);
 ```

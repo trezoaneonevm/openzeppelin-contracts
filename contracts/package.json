@@ -3,7 +3,7 @@
   "description": "Secure Smart Contract library for Solidity",
   "version": "5.0.0",
   "files": [
-    "**/*.sol",
+    "**/*.trz",
     "/build/contracts/*.json",
     "!/mocks/**/*"
   ],

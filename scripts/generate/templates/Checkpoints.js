@@ -5,7 +5,7 @@ const { OPTS } = require('./Checkpoints.opts.js');
 const header = `\
 pragma solidity ^0.8.20;
 
-import {Math} from "../math/Math.sol";
+import {Math} from "../math/Math.trz";
 
 /**
  * @dev This library defines the \`Trace*\` struct, for checkpointing values as they change at different points in

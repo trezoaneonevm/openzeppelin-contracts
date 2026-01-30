@@ -196,11 +196,11 @@ function supportsInterface(bytes4 interfaceId) public view virtual override retu
 
 #### SafeMath
 
-Methods in SafeMath superseded by native overflow checks in Solidity 0.8.0 were removed along with operations providing an interface for revert strings. The remaining methods were moved to `utils/Math.sol`.
+Methods in SafeMath superseded by native overflow checks in Solidity 0.8.0 were removed along with operations providing an interface for revert strings. The remaining methods were moved to `utils/Math.trz`.
 
 ```diff
-- import "@openzeppelin/contracts/utils/math/SafeMath.sol";
-+ import "@openzeppelin/contracts/utils/math/Math.sol";
+- import "@openzeppelin/contracts/utils/math/SafeMath.trz";
++ import "@openzeppelin/contracts/utils/math/Math.trz";
 
  function tryOperations(uint256 x, uint256 y) external view {
 -  (bool overflowsAdd, uint256 resultAdd) = SafeMath.tryAdd(x, y);
@@ -224,8 +224,8 @@ Custom Governor modules that override internal functions may require modificatio
 The `ECDSA` library is now focused on signer recovery. Previously it also included utility methods for producing digests to be used with signing or recovery. These utilities have been moved to the `MessageHashUtils` library and should be imported if needed:
 
 ```diff
- import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
-+import {MessageHashUtils} from "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol";
+ import {ECDSA} from "@openzeppelin/contracts/utils/cryptography/ECDSA.trz";
++import {MessageHashUtils} from "@openzeppelin/contracts/utils/cryptography/MessageHashUtils.trz";
 
  contract Verifier {
    using ECDSA for bytes32;
@@ -247,12 +247,12 @@ The upgradeable library no longer includes upgradeable variants for libraries an
 
 ```diff
  // Libraries
--import {AddressUpgradeable} from '@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol';
-+import {Address} from '@openzeppelin/contracts/utils/Address.sol';
+-import {AddressUpgradeable} from '@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.trz';
++import {Address} from '@openzeppelin/contracts/utils/Address.trz';
 
  // Interfaces
--import {IERC20Upgradeable} from '@openzeppelin/contracts-upgradeable/interfaces/IERC20.sol';
-+import {IERC20} from '@openzeppelin/contracts/interfaces/IERC20.sol';
+-import {IERC20Upgradeable} from '@openzeppelin/contracts-upgradeable/interfaces/IERC20.trz';
++import {IERC20} from '@openzeppelin/contracts/interfaces/IERC20.trz';
 ```
 
 #### Offchain Considerations
@@ -309,7 +309,7 @@ After 5.0, the storage location of some variables were changed. This is the case
 - `UUPSUpgradeable`: added granular `oz-upgrades-unsafe-allow-reachable` annotation to improve upgrade safety checks on latest version of the Upgrades Plugins (starting with `@openzeppelin/upgrades-core@1.21.0`). ([#3971](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3971))
 - `Initializable`: optimize `_disableInitializers` by using `!=` instead of `<`. ([#3787](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3787))
 - `Ownable2Step`: make `acceptOwnership` public virtual to enable usecases that require overriding it. ([#3960](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3960))
-- `UUPSUpgradeable.sol`: Change visibility to the functions `upgradeTo ` and `upgradeToAndCall ` from `external` to `public`. ([#3959](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3959))
+- `UUPSUpgradeable.trz`: Change visibility to the functions `upgradeTo ` and `upgradeToAndCall ` from `external` to `public`. ([#3959](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3959))
 - `TimelockController`: Add the `CallSalt` event to emit on operation schedule. ([#4001](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/4001))
 - Reformatted codebase with latest version of Prettier Solidity. ([#3898](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3898))
 - `Math`: optimize `log256` rounding check. ([#3745](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3745))
@@ -326,7 +326,7 @@ After 5.0, the storage location of some variables were changed. This is the case
 
 ### Deprecations
 
-- `ERC20Permit`: Added the file `IERC20Permit.sol` and `ERC20Permit.sol` and deprecated `draft-IERC20Permit.sol` and `draft-ERC20Permit.sol` since [EIP-2612](https://eips.ethereum.org/EIPS/eip-2612) is no longer a Draft. Developers are encouraged to update their imports. ([#3793](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3793))
+- `ERC20Permit`: Added the file `IERC20Permit.trz` and `ERC20Permit.trz` and deprecated `draft-IERC20Permit.trz` and `draft-ERC20Permit.trz` since [EIP-2612](https://eips.ethereum.org/EIPS/eip-2612) is no longer a Draft. Developers are encouraged to update their imports. ([#3793](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3793))
 - `Timers`: The `Timers` library is now deprecated and will be removed in the next major release. ([#4062](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/4062))
 - `ERC777`: The `ERC777` token standard is no longer supported by OpenZeppelin. Our implementation is now deprecated and will be removed in the next major release. The corresponding standard interfaces remain available. ([#4066](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/4066))
 - `ERC1820Implementer`: The `ERC1820` pseudo-introspection mechanism is no longer supported by OpenZeppelin. Our implementation is now deprecated and will be removed in the next major release. The corresponding standard interfaces remain available. ([#4066](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/4066))
@@ -371,7 +371,7 @@ After 5.0, the storage location of some variables were changed. This is the case
 - `SafeCast`: optimize downcasting of signed integers. ([#3565](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3565))
 - `ECDSA`: Remove redundant check on the `v` value. ([#3591](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3591))
 - `VestingWallet`: add `releasable` getters. ([#3580](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3580))
-- `VestingWallet`: remove unused library `Math.sol`. ([#3605](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3605))
+- `VestingWallet`: remove unused library `Math.trz`. ([#3605](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3605))
 - `VestingWallet`: make constructor payable. ([#3665](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3665))
 - `Create2`: optimize address computation by using assembly instead of `abi.encodePacked`. ([#3600](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3600))
 - `Clones`: optimized the assembly to use only the scratch space during deployments, and optimized `predictDeterministicAddress` to use fewer operations. ([#3640](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3640))
@@ -403,18 +403,18 @@ After 5.0, the storage location of some variables were changed. This is the case
 
 ### Deprecations
 
-- `EIP712`: Added the file `EIP712.sol` and deprecated `draft-EIP712.sol` since the EIP is no longer a Draft. Developers are encouraged to update their imports. ([#3621](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3621))
+- `EIP712`: Added the file `EIP712.trz` and deprecated `draft-EIP712.trz` since the EIP is no longer a Draft. Developers are encouraged to update their imports. ([#3621](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3621))
 
 ```diff
--import "@openzeppelin/contracts/utils/cryptography/draft-EIP712.sol";
-+import "@openzeppelin/contracts/utils/cryptography/EIP712.sol";
+-import "@openzeppelin/contracts/utils/cryptography/draft-EIP712.trz";
++import "@openzeppelin/contracts/utils/cryptography/EIP712.trz";
 ```
 
-- `ERC721Votes`: Added the file `ERC721Votes.sol` and deprecated `draft-ERC721Votes.sol` since it no longer depends on a Draft EIP (EIP-712). Developers are encouraged to update their imports. ([#3699](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3699))
+- `ERC721Votes`: Added the file `ERC721Votes.trz` and deprecated `draft-ERC721Votes.trz` since it no longer depends on a Draft EIP (EIP-712). Developers are encouraged to update their imports. ([#3699](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/3699))
 
 ```diff
--import "@openzeppelin/contracts/token/ERC721/extensions/draft-ERC721Votes.sol";
-+import "@openzeppelin/contracts/token/ERC721/extensions/ERC721Votes.sol";
+-import "@openzeppelin/contracts/token/ERC721/extensions/draft-ERC721Votes.trz";
++import "@openzeppelin/contracts/token/ERC721/extensions/ERC721Votes.trz";
 ```
 
 ### ERC-721 Compatibility Note
@@ -622,7 +622,7 @@ It is no longer possible to call an `initializer`-protected function from within
 
 - `ERC20FlashMint` is no longer a Draft ERC. ([#2673](https://github.com/OpenZeppelin/openzeppelin-contracts/pull/2673)))
 
-**How to update:** Change your import paths by removing the `draft-` prefix from `@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20FlashMint.sol`.
+**How to update:** Change your import paths by removing the `draft-` prefix from `@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20FlashMint.trz`.
 
 > See [Releases and Stability: Drafts](https://docs.openzeppelin.com/contracts/4.x/releases-stability#drafts).
 
@@ -951,7 +951,7 @@ Refer to the table below to adjust your inheritance list.
 ### Breaking changes in drafts
 
 - `TokenMetadata` has been renamed to `ERC20Metadata`. ([#1618](https://github.com/OpenZeppelin/openzeppelin-solidity/pull/1618))
-- The library `Counter` has been renamed to `Counters` and its API has been improved. See an example in `ERC721`, lines [17](https://github.com/OpenZeppelin/openzeppelin-solidity/blob/3cb4a00fce1da76196ac0ac3a0ae9702b99642b5/contracts/token/ERC721/ERC721.sol#L17) and [204](https://github.com/OpenZeppelin/openzeppelin-solidity/blob/3cb4a00fce1da76196ac0ac3a0ae9702b99642b5/contracts/token/ERC721/ERC721.sol#L204). ([#1610](https://github.com/OpenZeppelin/openzeppelin-solidity/pull/1610))
+- The library `Counter` has been renamed to `Counters` and its API has been improved. See an example in `ERC721`, lines [17](https://github.com/OpenZeppelin/openzeppelin-solidity/blob/3cb4a00fce1da76196ac0ac3a0ae9702b99642b5/contracts/token/ERC721/ERC721.trz#L17) and [204](https://github.com/OpenZeppelin/openzeppelin-solidity/blob/3cb4a00fce1da76196ac0ac3a0ae9702b99642b5/contracts/token/ERC721/ERC721.trz#L204). ([#1610](https://github.com/OpenZeppelin/openzeppelin-solidity/pull/1610))
 
 ## 2.1.3 (2019-02-26)
 

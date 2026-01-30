@@ -1,7 +1,7 @@
 const { isNodeType, findAll } = require('solidity-ast/utils');
 const { slug } = require('./helpers');
 
-module.exports.anchor = function anchor({ item, contract }) {
+module.exports.trezoaanchor = function trezoaanchor({ item, contract }) {
   let res = '';
   if (contract) {
     res += contract.name + '-';

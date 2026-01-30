@@ -32,18 +32,18 @@ function generateFromTemplate(file, template, outputPrefix = '') {
 
 // Contracts
 for (const [file, template] of Object.entries({
-  'utils/math/SafeCast.sol': './templates/SafeCast.js',
-  'utils/structs/EnumerableSet.sol': './templates/EnumerableSet.js',
-  'utils/structs/EnumerableMap.sol': './templates/EnumerableMap.js',
-  'utils/structs/Checkpoints.sol': './templates/Checkpoints.js',
-  'utils/StorageSlot.sol': './templates/StorageSlot.js',
+  'utils/math/SafeCast.trz': './templates/SafeCast.js',
+  'utils/structs/EnumerableSet.trz': './templates/EnumerableSet.js',
+  'utils/structs/EnumerableMap.trz': './templates/EnumerableMap.js',
+  'utils/structs/Checkpoints.trz': './templates/Checkpoints.js',
+  'utils/StorageSlot.trz': './templates/StorageSlot.js',
 })) {
   generateFromTemplate(file, template, './contracts/');
 }
 
 // Tests
 for (const [file, template] of Object.entries({
-  'utils/structs/Checkpoints.t.sol': './templates/Checkpoints.t.js',
+  'utils/structs/Checkpoints.t.trz': './templates/Checkpoints.t.js',
 })) {
   generateFromTemplate(file, template, './test/');
 }
